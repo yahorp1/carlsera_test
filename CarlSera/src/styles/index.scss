@@ -1,0 +1,38 @@
+// Import Bootstrap variable overrides first
+@import "./bootstrap-overrides.scss";
+
+// Import Bootstrap with our custom variables
+@import "~bootstrap/scss/bootstrap";
+
+@import "react-toastify/dist/ReactToastify.css";
+@import 'node_modules/react-modal-video/scss/modal-video.scss';
+@import "slick-carousel/slick/slick.css";
+
+@import "../../public/assets/fonts/gordita/stylesheet.css";
+@import "../../public/assets/fonts/bootstrap-icons-1.11.1/font/bootstrap-icons.css";
+@import "../../public/assets/fonts/font-awesome-6.4.2/css/all.css";
+
+// Import our custom styles AFTER Bootstrap to ensure they override
+@import "../../public/assets/scss/style.scss";
+
+// Custom styles for DST Properties
+.property-card-hover {
+  transition: all 0.3s ease;
+  
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+    
+    .card-title {
+      color: var(--bs-primary) !important;
+    }
+  }
+  
+  .card-img-top {
+    transition: transform 0.3s ease;
+  }
+  
+  &:hover .card-img-top {
+    transform: scale(1.05);
+  }
+}

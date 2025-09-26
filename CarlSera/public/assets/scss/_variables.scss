@@ -1,0 +1,20 @@
+// Font Family
+$main-font: 'Gordita';
+$sub-font: 'EB Garamond', serif;
+$bootstrapFont: 'bootstrap-icons';
+$font-awesome: 'Font Awesome 6 Pro';
+
+// Color Settings
+$text-color: rgba(14,35,28,0.8);
+$text-dark: #0E231C;
+$color-one: #1F5C4D; // primary brand green
+$color-two: #0F3D33; // dark green (hover/headers)
+$color-three: #EEF3F1; // light mint background
+$color-four: #E6EEE9; // subtle section background
+$color-five: #F7FAF8; // soft off-white
+$color-six: #2E7D66; // accent green (buttons/badges)
+
+// Bootstrap color overrides
+$primary: $text-color;
+$blue: $text-color;
+
